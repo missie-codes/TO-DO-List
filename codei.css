@@ -1,0 +1,119 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: cursive;
+    box-sizing: border-box;
+}
+html body{
+    height: 100%;
+}
+.container{
+
+    height: 100vh;
+    width: 100%;
+    background:linear-gradient(90deg,#559988,#559945);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.to-do{
+    min-height: 150px;
+    min-width: 120px;
+    padding: 20px;
+    border-radius: 10px;
+    border-color: black;
+    border: 3px solid black;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    align-items:center;
+    gap: 20px;
+}
+h2{
+    
+    margin-bottom: 20px;
+}
+.row{
+    min-width: 70px;
+    margin-right: 25px;
+    display: flex;
+   justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+   /* border: 2px solid white;*/
+}
+input{
+    background: white;        /* gives it a clean white box */
+border-radius: 5px;       /* makes corners round */
+padding: 8px 10px;        /* adds space inside the input */
+color: #333;              /* text color */
+font-size: 16px;          /* slightly bigger font */
+}
+.but{
+    min-height: 40px; /* Example: Changed from 10px to be more noticeable */
+    min-width: 60px;  /* Example: Changed from 10px to be more noticeable */
+    /* Add any other styles you want here, e.g. background-color, border, etc. */
+    background-color: #f7a30c; /* Example Style */
+    color: white; /* Example Style */
+    border: none; /* Example Style to remove default button border */
+    border-radius: 5px; /* Example Style */
+    padding: 8px 15px; /* Example Style */
+    font-weight: bold; /* Example Style */
+    cursor: pointer; /* Example Style */
+    
+}
+ul li{
+    list-style: none;
+    font-size: 17px;
+    
+    padding: 12px 60px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    
+    
+}
+
+ul li::before{
+    content: "";
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images.png);
+    background-size: cover;
+    background-position: center;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5px;
+    border: 2px solid white;
+    
+    
+}
+ul li.checked{
+    color: burlywood;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    
+    background-image: url(checked.png);
+}
+
+ul li span{
+    position: absolute;
+    right: 0px;
+
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    color: blueviolet;
+    line-height: 40px;
+    text-align: center;
+    font-size: 22px;
+    border-radius: 50%;
+}
+ul li span:hover{
+    background: #edeef0;
+}
